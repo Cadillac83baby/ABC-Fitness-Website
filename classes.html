@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Classes - ABC Fitness Studio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Fitness Classes</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="classes.html">Classes</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<div class="container">
+    <h2>Our Featured Classes</h2>
+
+    <!-- VIEW CART TEXT DISPLAY -->
+    <p id="cartStatus">Cart: 0 items</p>
+
+    <div class="grid">
+        <div class="class-card">
+            <h3>Yoga</h3>
+            <p>Relaxing and empowering mind-body practice.</p>
+            <button class="addCartBtn">Add to Cart</button>
+        </div>
+
+        <div class="class-card">
+            <h3>Zumba</h3>
+            <p>High-energy dance workout for fun and fitness.</p>
+            <button class="addCartBtn">Add to Cart</button>
+        </div>
+
+        <div class="class-card">
+            <h3>Pilates</h3>
+            <p>Strengthen your core and improve balance.</p>
+            <button class="addCartBtn">Add to Cart</button>
+        </div>
+    </div>
+
+    <!-- CART ACTION BUTTONS -->
+    <div class="cart-actions">
+        <button id="viewCart">View Cart</button>
+        <button id="clearCart">Clear Cart</button>
+        <button id="processOrder">Process Order</button>
+    </div>
+</div>
+
+<!-- SIMPLE CART MODAL -->
+<div id="cartModal" class="modal" style="display: none;">
+    <div class="modal-content">
+        <span id="closeCart" class="close">&times;</span>
+        <h2>Your Cart</h2>
+        <ul id="cartItems">
+            <!-- Items will be injected here by JavaScript -->
+        </ul>
+        <p id="cartTotal"></p>
+    </div>
+</div>
+
+<footer>
+    <form id="subscribeForm" class="subscribe-area" onsubmit="return false;">
+        <label for="subscribeEmail">Subscribe for updates:</label>
+        <input type="email" id="subscribeEmail" placeholder="Enter your email" required>
+        <button id="subscribeBtn" type="button">Subscribe</button>
+    </form>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
